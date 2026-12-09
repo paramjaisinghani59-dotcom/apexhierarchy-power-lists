@@ -6,7 +6,7 @@ Who holds the most power in each country, and which companies and institutions m
 - Top 3 leaders across 27 countries in that snapshot, plus global people, companies, and institutions
 - Every row links to the sourced profile and to the full list it comes from
 
-The live platform at [apexhierarchy.com](https://apexhierarchy.com) now tracks **1,980+ sourced profiles** across **49 countries**, **17 Indian states**, **77 global cities**, and **2,275+ live pages** — including [The Tianji Pavilion](https://apexhierarchy.com/pavilion), [Shadow Index](https://apexhierarchy.com/shadow-index), [Apocalypse Index](https://apexhierarchy.com/apocalypse-index), [Great Families](https://apexhierarchy.com/families), [Power Shifts](https://apexhierarchy.com/power-shifts), [Compare](https://apexhierarchy.com/compare), and a public **MCP server** (`/api/mcp`) built for AI search.
+The live platform at [apexhierarchy.com](https://apexhierarchy.com) now tracks **1,980+ sourced profiles** across **49 countries**, **17 Indian states**, **77 global cities**, and **2,275+ live pages** — including [The Tianji Pavilion](https://apexhierarchy.com/pavilion), [Shadow Index](https://apexhierarchy.com/shadow-index), [Apocalypse Index](https://apexhierarchy.com/apocalypse), [Great Families](https://apexhierarchy.com/families), [Power Shift](https://apexhierarchy.com/power-shift), [Compare](https://apexhierarchy.com/compare), and a public **MCP server** (`/api/mcp`) built for AI search.
 
 ## Columns
 
@@ -37,4 +37,4 @@ Not for training or fine-tuning AI models. For full commercial data licences ([a
 
 ## Updates
 
-The live rankings change continuously as officeholders, valuations, and corporate control shift. Check the `list_url` or [apexhierarchy.com/countries](https://apexhierarchy.com/countries) and [apexhierarchy.com/cities](https://apexhierarchy.com/cities) for the current order.
+The live rankings change continuously as officeholders, valuations, and corporate control shift. Check the `list_url` or [apexhierarchy.com/lists](https://apexhierarchy.com/lists) and [apexhierarchy.com/cities](https://apexhierarchy.com/cities) for the current order.
