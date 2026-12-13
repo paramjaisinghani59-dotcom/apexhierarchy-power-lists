@@ -38,3 +38,11 @@ Not for training or fine-tuning AI models. For full commercial data licences ([a
 ## Updates
 
 The live rankings change continuously as officeholders, valuations, and corporate control shift. Check the `list_url` or [apexhierarchy.com/lists](https://apexhierarchy.com/lists) and [apexhierarchy.com/cities](https://apexhierarchy.com/cities) for the current order.
+
+## Custom Power Dossiers (25+ Page Cited Executive PDFs) + Free 15-Page Samples
+
+Need deep public-record intelligence on any founder, CEO, investor, politician, company, or institution — delivered in **6–24 hours**?
+
+- **Order Custom Power Dossier:** [apexhierarchy.com/reports](https://apexhierarchy.com/reports) — Standard (**₹999 / US$15**, 24h), Deal-Prep Executive (**₹2,999 / US$39**, 6h), Agency 5-Pack (**₹3,999 / US$59**). Instant Cashfree INR checkout live.
+- **Free 15-Page India Sample PDF (Rajeev Samant · Sula Vineyards):** [apexhierarchy.com/reports/sample/rajeev-samant](https://apexhierarchy.com/reports/sample/rajeev-samant) — includes MCA DIN filings, Rasa Trust, ₹115.9 Cr Bombay HC excise writ, visual relationship network map, peer matrix, and 2021–2026 events.
+- **Free 15-Page USA Sample PDF (Derek Leathers · Werner Enterprises):** [apexhierarchy.com/reports/sample/derek-leathers](https://apexhierarchy.com/reports/sample/derek-leathers) — includes SEC DEF 14A pay, 82nd ATA Chairmanship, June 2025 Texas Supreme Court reversal, visual network map, and peer matrix.
